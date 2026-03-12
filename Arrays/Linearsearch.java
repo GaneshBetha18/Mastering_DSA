@@ -1,0 +1,41 @@
+package Arrays;
+public class Linearsearch {
+    public static void main(String[] args){
+        int[] arr = {10,20,30,40,50};
+        int target = 30;
+        // boolean found = false;
+        int index = -1;
+
+        for(int i=0;i<arr.length;i++){
+            if(arr[i] == target){
+                // found = true;
+                index = i;
+                break;
+            }
+        }
+        if(index != -1){
+            System.out.println("Element found at: " + index);
+        }else{
+            System.out.println("Element not found");
+        }
+    }
+//     public static void main(String[] args){
+//         int[] arr = {10,20,30,40,50};
+//         int target = 30;
+//         int index = linearSearch(arr, target);
+    
+//         if(index != -1){
+//             System.out.println("Element found at index:" + index);
+//         }else{
+//             System.out.println("Element not found");
+//         }
+//     }
+
+//     static int linearSearch(int[] arr, int target){
+//         for(int i=0;i<arr.length;i++){
+//             if(arr[i] == target)
+//                 return i;
+//         }
+//         return -1;
+//    }
+}
