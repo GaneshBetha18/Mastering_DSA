@@ -99,6 +99,65 @@ public class BasicDemo {
     // }
 
     //6️⃣ Rearrange Increasing-Decreasing
+    // public static void main(String[] args) {
+    //     Scanner sc = new Scanner(System.in);
+    //     int n = sc.nextInt();
+    //     int[] arr = new int[n];
+
+    //     for(int i=0;i<n;i++){
+    //         arr[i] = sc.nextInt();
+    //     }
+    //     Arrays.sort(arr);
+    //     System.err.println("Rearrange Increasing-Decreasing: ");
+    //     for(int i=0;i<arr.length/2;i++){
+    //         System.err.println(arr[i] + " ");
+    //     }
+
+    //     for(int i=arr.length-1;i>=arr.length/2;i--){
+    //         System.err.println(arr[i] + " ");
+    //     }
+    //     sc.close();
+    // }
+
+    //7️⃣ Sum of Array
+    // public static void main(String[] args) {
+    //     Scanner sc = new Scanner(System.in);
+    //     int n = sc.nextInt();
+    //     int[] arr = new int[n];
+
+    //     for(int i=0;i<n;i++){
+    //         arr[i] = sc.nextInt();
+    //     }
+
+    //     int sum = 0;
+    //     for(int i=0;i<n;i++){
+    //         sum += arr[i];
+    //     }
+    //     System.err.println(sum);
+    //     sc.close();
+    // }
+
+    //8️⃣ Rotate Array by K
+    // public static void main(String[] args) {
+        // Scanner sc = new Scanner(System.in);
+        // int n = sc.nextInt();
+        // int[] arr = new int[n];
+        // int k = sc.nextInt();
+
+        // for(int i=0;i<n;i++){
+        //     arr[i] = sc.nextInt();
+        // }
+    //     for(int i=k;i<n;i++){
+    //         System.out.print(arr[i] + " ");
+    //     }
+
+    //     for(int i=0;i<k;i++){
+    //         System.out.print(arr[i] + " ");
+    //     }
+    //     sc.close();
+    // }
+
+    //🔟 Median of Array
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
         int n = sc.nextInt();
@@ -108,13 +167,10 @@ public class BasicDemo {
             arr[i] = sc.nextInt();
         }
         Arrays.sort(arr);
-        System.err.println("Rearrange Increasing-Decreasing: ");
-        for(int i=0;i<arr.length/2;i++){
-            System.err.println(arr[i] + " ");
-        }
-
-        for(int i=arr.length-1;i>=arr.length/2;i--){
-            System.err.println(arr[i] + " ");
+        if(n%2 == 0){
+            System.out.println((arr[n/2]+arr[n/2-1])/2.0);
+        } else {
+            System.out.println(arr[n/2]);
         }
         sc.close();
     }
